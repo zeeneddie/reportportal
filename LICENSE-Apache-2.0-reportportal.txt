@@ -1,0 +1,65 @@
+MarQed.ai Fork Attribution — ReportPortal Umbrella
+====================================================
+
+This repository (`zeeneddie/reportportal`) is a fork of the upstream
+[ReportPortal meta-repository](https://github.com/reportportal/reportportal),
+maintained by MarQed.ai as the **orchestration entry-point** (docker-compose,
+deployment configuration, infrastructure manifests) of the MarQed test-rapportage
+stack per ADR-059 v1.4.
+
+Role of this umbrella fork
+--------------------------
+- Provides the `docker-compose.yml` and deployment manifests that wire the
+  service components together.
+- Does **not** carry source-code patches to the ReportPortal services
+  themselves. All MarQed.ai source modifications live in the four
+  dedicated source-forks (see "Companion source-forks" below).
+
+Companion source-forks (where patched source code lives)
+--------------------------------------------------------
+- `marqed-ai/mq-reportportal-service-api`     (Java/Spring backend)
+- `marqed-ai/mq-reportportal-service-ui`      (React frontend)
+- `marqed-ai/mq-reportportal-migrations`      (PostgreSQL Flyway schemas)
+- `marqed-ai/mq-reportportal-api-registry`    (OpenAPI specs, submodule)
+
+Each companion source-fork carries its own `LICENSE-Apache-2.0-reportportal.txt`
+and (where applicable) `NOTICE-upstream-*.txt`, plus its own `v0.0-fork-point`
+tag pinning the upstream commit at fork-creation.
+
+Fork-point pin (this repository)
+--------------------------------
+- Upstream:         https://github.com/reportportal/reportportal
+- Upstream license: Apache License 2.0
+- Fork-point tag:   v0.0-fork-point
+- Fork-point SHA:   7d4849a0734cc4cadd01287bb5141ca25dc26fad
+- Fork-date:        2026-05-21
+
+MarQed.ai modifications (umbrella scope only)
+---------------------------------------------
+- Attribution files: this file, `NOTICE-upstream-reportportal.txt`,
+  README MarQed-fork banner.
+- Smoke-modification: comment block in `docker-compose.yml` referencing
+  this fork-point and ADR-059 v1.4.
+- No per-file source modifications. Source patches happen in companion
+  source-forks listed above.
+
+Upstream copyright
+------------------
+The upstream ReportPortal codebase is Copyright (C) EPAM Systems, Inc.
+and licensed under the Apache License, Version 2.0. The full upstream
+license text is preserved in `LICENSE`. See `NOTICE-upstream-reportportal.txt`
+for the upstream NOTICE file required by Apache-2.0 §4(d).
+
+License
+-------
+MarQed.ai modifications in this repository are released under the same
+Apache License 2.0 as the upstream project. See `LICENSE` for the full
+license text.
+
+References
+----------
+- ADR-059 v1.4: `marqed-ai/mq-platform/docs/adr/ADR-059-mq-testing-ui-reportportal-fork.md`
+- Repo evaluation register: `marqed-ai/mq-platform/docs/repo-evaluaties.md` §32
+- Fork-First discipline: `marqed-ai/mq-platform/README.md` §Key Principles P22
+
+— MarQed.ai, 2026-05-21

@@ -1,4 +1,28 @@
-# [ReportPortal.io](http://ReportPortal.io)
+# MarQed.ai fork — ReportPortal umbrella
+
+> **This is a MarQed.ai fork of the upstream ReportPortal meta-repository.**
+>
+> **Role**: orchestration entry-point (docker-compose / deployment manifests) for
+> the MarQed test-rapportage stack per [ADR-059 v1.4](https://github.com/marqed-ai/mq-platform/blob/main/docs/adr/ADR-059-mq-testing-ui-reportportal-fork.md).
+> Patched source code lives in the four dedicated companion source-forks:
+>
+> - [`marqed-ai/mq-reportportal-service-api`](https://github.com/marqed-ai/mq-reportportal-service-api) — Java/Spring backend
+> - [`marqed-ai/mq-reportportal-service-ui`](https://github.com/marqed-ai/mq-reportportal-service-ui) — React frontend
+> - [`marqed-ai/mq-reportportal-migrations`](https://github.com/marqed-ai/mq-reportportal-migrations) — PostgreSQL Flyway schemas
+> - [`marqed-ai/mq-reportportal-api-registry`](https://github.com/marqed-ai/mq-reportportal-api-registry) — OpenAPI specs (submodule)
+>
+> **Fork-point**: tag `v0.0-fork-point` @ upstream SHA `7d4849a0` (2026-05-21).
+> See [`LICENSE-Apache-2.0-reportportal.txt`](./LICENSE-Apache-2.0-reportportal.txt) for attribution and
+> [`NOTICE-upstream-reportportal.txt`](./NOTICE-upstream-reportportal.txt) for the preserved upstream NOTICE
+> (Apache-2.0 §4(d)).
+>
+> **Discipline**: P22 Fork-First (Tier-2 umbrella; Tier-1 source-forks).
+> Mens-gedreven sync via [`mq-platform/docs/repo-evaluaties.md`](https://github.com/marqed-ai/mq-platform/blob/main/docs/repo-evaluaties.md) §32.
+> No per-file source modifications in this umbrella; all source patches happen in the four companion forks above.
+
+---
+
+# Upstream README — [ReportPortal.io](http://ReportPortal.io)
 
 [![Join Slack chat!](https://img.shields.io/badge/slack-join-brightgreen.svg)](https://slack.epmrpp.reportportal.io/)
 [![stackoverflow](https://img.shields.io/badge/reportportal-stackoverflow-orange.svg?style=flat)](http://stackoverflow.com/questions/tagged/reportportal)
