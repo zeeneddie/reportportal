@@ -1,0 +1,16 @@
+Upstream NOTICE preserved per Apache License 2.0 §4(d)
+======================================================
+
+Source: https://github.com/reportportal/reportportal/blob/master/NOTICE
+Pinned at upstream commit: 7d4849a0734cc4cadd01287bb5141ca25dc26fad
+Pinned at fork-point tag:  v0.0-fork-point
+Pinned on:                 2026-05-21
+
+------------------------ BEGIN UPSTREAM NOTICE ------------------------
+
+ReportPortal  <https://reportportal.io>
+Copyright (C) 2024 EPAM Systems, Inc.
+
+This project may include or depend on other open source projects.
+
+------------------------- END UPSTREAM NOTICE -------------------------

@@ -105,6 +105,16 @@ x-analyzer-environment: &common-analyzer-environment
   # DATASTORE_BUCKETPOSTFIX: ""
   # DATASTORE_DEFAULTBUCKETNAME: my-rp-bucket/analyzer
 
+## ---------------------------------------------------------------------------
+## MarQed-fork umbrella v0.0-fork-point (upstream SHA 7d4849a0, 2026-05-21)
+## See ADR-059 v1.4 and mq-platform/docs/repo-evaluaties.md §32.
+## Patched source code lives in companion source-forks:
+##   - marqed-ai/mq-reportportal-service-api
+##   - marqed-ai/mq-reportportal-service-ui
+##   - marqed-ai/mq-reportportal-migrations
+##   - marqed-ai/mq-reportportal-api-registry
+## This umbrella holds orchestration only (no per-file source modifications).
+## ---------------------------------------------------------------------------
 services:
   ##
   ## ReportPortal dependencies
